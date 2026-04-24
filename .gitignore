@@ -1,0 +1,9 @@
+# Kredenciale - kurrë në GitHub
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Skedarë të përkohshëm
+*.tmp

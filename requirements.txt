@@ -1,0 +1,9 @@
+azure-cognitiveservices-speech==1.49.0
+azure-core==1.38.2
+python-dotenv==1.2.2
+openai==2.32.0
+noisereduce==3.0.3
+scipy==1.17.1
+
+# Varësi e jashtme (nuk instalohet me pip):
+# ffmpeg >= 8.1 -- https://ffmpeg.org/download.html
